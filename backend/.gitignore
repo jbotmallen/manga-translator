@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Test scratch / cache
+.pytest_cache/
+.pytest_tmp/
+.pytest-tmp/
+pytest_tmp/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+
+# Model weights (re-downloaded at runtime)
+models/*.pt
+models/*.onnx
+lib/comic-text-detector/data/*.pt
+lib/comic-text-detector/data/*.onnx
+
+# Pipeline outputs
+out/
+translated/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,22 @@
+manga-translator backend
+========================
+
+Licensed under GPL-3.0 (see ./LICENSE).
+
+This product includes third-party software vendored under `lib/`.
+
+------------------------------------------------------------------------
+lib/comic-text-detector/
+  Upstream: https://github.com/dmMaze/comic-text-detector
+  License:  GNU General Public License v3.0 (see lib/comic-text-detector/LICENSE)
+  Used via: dynamic sys.path injection in manga_translator/detection.py
+------------------------------------------------------------------------
+
+Model weights downloaded at runtime:
+  - ogkalu/comic-speech-bubble-detector-yolov8m  (Hugging Face)
+    Pinned revision: 21d5af0a9c69bb522b9968d6cc915f898d71a264
+  - dmMaze/comic-text-detector  (vendored .pt — verify SHA before use)
+
+Runtime services that may receive your data:
+  - Google Gemini API (google-genai)
+  - Google Translate (deep-translator, fallback path)

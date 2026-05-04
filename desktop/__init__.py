@@ -1,0 +1,1 @@
+"""Desktop frontend for MangaSync."""

@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.test-artifacts/
+.pytest_tmp/
+.pytest-tmp/
+pytest_tmp/
+pytest-tmp/
+
+backend/.pytest_cache/
+backend/.pytest_tmp/
+backend/.pytest-tmp/
+backend/pytest_tmp/
+backend/pytest-tmp/
+
+backend/venv/
+backend/out/
+backend/translated/
+translated/
+
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Model weights (re-downloaded at runtime)
+backend/models/*.pt
+backend/models/*.onnx
+backend/lib/comic-text-detector/data/*.pt
+backend/lib/comic-text-detector/data/*.onnx
+
+# Stale pytest cache dirs
+backend/pytest-cache-files-*/
+pytest-cache-files-*/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
